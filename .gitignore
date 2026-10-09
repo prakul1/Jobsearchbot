@@ -1,0 +1,17 @@
+.claude/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+profile.yaml
+profile_template.yaml
+documents/*.pdf
+!documents/.gitkeep
+/*.pdf
+*.db
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+data/
+*.egg-info/

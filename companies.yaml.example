@@ -1,0 +1,22 @@
+# Companies/searches to poll on each discovery run.
+# Copy to companies.yaml and edit freely — restart the app to pick up changes.
+
+# Greenhouse board slugs (from the company's careers page URL, e.g.
+# https://boards.greenhouse.io/<slug>).
+greenhouse:
+  - stripe
+  - gitlab
+  - coinbase
+
+# Lever board slugs (from https://jobs.lever.co/<slug>).
+lever:
+  - palantir
+
+# Adzuna keyword/location searches, one per target role x location
+# combination you want covered. Uses profile.yaml's target_roles /
+# target_locations as a starting point — edit to taste.
+adzuna_searches:
+  - keywords: "LLM Engineer"
+    location: "Remote"
+  - keywords: "Python Developer"
+    location: "Remote"

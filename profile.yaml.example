@@ -1,0 +1,89 @@
+# =============================================================
+# JOB APPLICATION AGENT — PROFILE CONFIG (EXAMPLE)
+# Copy this file to profile.yaml and fill in your real values.
+# profile.yaml is gitignored — it is never committed.
+# Leave a field blank ("") if not applicable; the bot will skip
+# that form field rather than guess.
+# =============================================================
+
+personal:
+  full_name: "Jane Doe"
+  preferred_name: ""              # if different from full_name
+  email: "jane@example.com"
+  phone: "+1-555-0100"
+  current_location: "City, State/Region, Country"
+  willing_to_relocate: true
+  open_to_remote: true
+  linkedin_url: ""
+  github_url: ""
+  portfolio_url: ""               # optional personal site
+
+work_authorization:
+  country: "United States"
+  status: "citizen"                # citizen | permanent_resident | visa_required | other
+  needs_sponsorship: false
+
+experience:
+  current_title: "Software Engineer"
+  current_employer: "Acme Corp"
+  total_years_experience: 1.0
+  notice_period_days: 30           # set to 0 if immediately available
+  currently_employed: true
+
+  # Used only if a form explicitly asks — leave blank to skip these fields
+  # rather than have the bot guess a number on your behalf.
+  current_ctc: ""
+  expected_ctc: ""
+
+education:
+  degree: "B.S. Computer Science"
+  institution: "State University"
+  graduation_year: 2025
+  cgpa: 3.5
+
+# ---- target roles, in priority order (highest priority scored first) ----
+target_roles:
+  - title_keywords: ["Software Engineer", "Backend Engineer"]
+    seniority: ["entry level", "junior", "associate", "new grad"]
+    priority: 1
+  - title_keywords: ["Data Analyst"]
+    seniority: ["entry level", "junior"]
+    priority: 2
+
+target_locations:
+  - "Remote"
+  - "San Francisco, CA"
+
+# ---- documents the form-filler can attach ----
+# Put the actual files in the /documents folder with these exact names.
+documents:
+  resume: "documents/resume.pdf"
+  cover_letter: ""            # leave blank — generated fresh per job by the AI
+  transcripts: ""
+  certificates: []
+  portfolio_pdf: ""
+
+# ---- skills/projects the AI should pull from when drafting cover letters ----
+key_skills:
+  - "Python, SQL"
+  - "REST APIs, Docker"
+
+key_projects:
+  - name: "Example Project"
+    stack: "Python, FastAPI, Postgres"
+    one_liner: "One-sentence description of what it does and why it matters."
+
+# ---- optional / voluntary demographic questions (EEO, gender, veteran status, etc.) ----
+# Default: bot always selects "Decline to self-identify" / "Prefer not to say"
+# where that option exists, and skips the field otherwise.
+voluntary_disclosures:
+  policy: "decline_to_answer"   # decline_to_answer | answer_manually
+
+# ---- automation controls ----
+automation:
+  daily_application_cap: 15
+  human_review_required: true      # Phase 1: every application needs your Telegram approval
+  auto_skip_flags:
+    - "requests government ID before interview"
+    - "requests payment or bank details"
+    - "salary too good to be true for stated seniority"

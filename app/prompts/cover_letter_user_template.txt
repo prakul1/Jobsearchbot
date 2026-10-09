@@ -1,0 +1,15 @@
+Write a cover letter / cold email of no more than {max_words} words for the candidate below applying to the job posting below.
+
+# Candidate background
+Name: {full_name}
+Current role: {current_title} at {current_employer} ({total_years_experience} years of experience)
+Key skills: {key_skills}
+Key projects:
+{key_projects}
+
+# Job posting
+Company: {company}
+Title: {title}
+Location: {location}
+Description:
+{description}
